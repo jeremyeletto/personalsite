@@ -812,8 +812,65 @@ h2 {
   color: var(--muted);
 }
 
-.case-card h2 {
-  margin-bottom: 0.75rem;
+.ai-head {
+  max-width: 720px;
+}
+
+.ai-head h2 {
+  margin-bottom: 0.5rem;
+}
+
+.ai-intro {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.ai-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 1.75rem;
+}
+
+.ai-tile {
+  padding: 1.25rem;
+  border-radius: 12px;
+  background: var(--surface-soft);
+  border: 1px solid var(--surface);
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.ai-tile .case-metric {
+  margin: 0;
+  font-size: 1.6rem;
+}
+
+.ai-tile .case-text {
+  font-size: 0.9rem;
+}
+
+.ai-label {
+  margin: 0.25rem 0 0;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+@media (max-width: 1024px) {
+  .ai-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .ai-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 .case-eyebrow {

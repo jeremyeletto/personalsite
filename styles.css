@@ -392,9 +392,9 @@ main {
 
 .hero-top {
   display: grid;
-  grid-template-columns: 1fr 1.2fr;
+  grid-template-columns: minmax(0, 340px) 1fr;
   gap: 3rem;
-  align-items: stretch;
+  align-items: center;
 }
 
 .hero-bottom {
@@ -429,7 +429,9 @@ main {
 
 .hero-video {
   width: 100%;
-  height: calc(100% + 0.5rem);
+  height: 100%;
+  max-height: 340px;
+  aspect-ratio: 1 / 1;
   object-fit: cover;
   object-position: center bottom;
   background: rgba(18, 20, 32, 0.98);
@@ -448,7 +450,7 @@ main {
 
 .hero-text h1 {
   font-family: var(--font-sans);
-  font-size: clamp(2.25rem, 5vw, 3.4rem);
+  font-size: clamp(2rem, 4vw, 2.75rem);
   margin: 0;
   letter-spacing: -0.035em;
   font-weight: 600;

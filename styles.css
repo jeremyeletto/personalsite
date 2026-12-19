@@ -404,8 +404,9 @@ main {
 .hero-right {
   display: flex;
   flex-direction: column;
-  gap: 1.5rem;
+  gap: 1.25rem;
   align-items: flex-start;
+  margin-top: 1rem;
 }
 
 .hero-illustration {

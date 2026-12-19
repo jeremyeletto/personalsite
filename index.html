@@ -25,7 +25,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&family=Inter:wght@400;500;600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
@@ -134,40 +134,64 @@
 
         <article class="glass card">
           <h2>Toolset</h2>
-          <ul class="pill-list compact">
+          <ul class="focus-list compact">
             <li>
-              <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/jira.svg" alt="Jira" class="tool-icon tool-icon-jira" />
-              Jira
+              <span class="focus-icon" aria-hidden="true"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/jira.svg" alt="" class="tool-icon tool-icon-jira" /></span>
+              <div>
+                <p class="focus-title">Jira</p>
+                <p class="focus-text">Roadmaps and sprints</p>
+              </div>
             </li>
             <li>
-              <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/confluence.svg" alt="Confluence" class="tool-icon tool-icon-confluence" />
-              Confluence
+              <span class="focus-icon" aria-hidden="true"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/confluence.svg" alt="" class="tool-icon tool-icon-confluence" /></span>
+              <div>
+                <p class="focus-title">Confluence</p>
+                <p class="focus-text">Specs and PRDs</p>
+              </div>
             </li>
             <li>
-              <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/tableau.svg" alt="Tableau" class="tool-icon tool-icon-tableau" />
-              Tableau
+              <span class="focus-icon" aria-hidden="true"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/tableau.svg" alt="" class="tool-icon tool-icon-tableau" /></span>
+              <div>
+                <p class="focus-title">Tableau</p>
+                <p class="focus-text">Product analytics</p>
+              </div>
             </li>
             <li>
-              <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/figma.svg" alt="Figma" class="tool-icon tool-icon-figma" />
-              Figma
+              <span class="focus-icon" aria-hidden="true"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/figma.svg" alt="" class="tool-icon tool-icon-figma" /></span>
+              <div>
+                <p class="focus-title">Figma</p>
+                <p class="focus-text">Wireframes and prototypes</p>
+              </div>
             </li>
             <li>
-              <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/miro.svg" alt="Miro" class="tool-icon tool-icon-miro" />
-              Miro
+              <span class="focus-icon" aria-hidden="true"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/miro.svg" alt="" class="tool-icon tool-icon-miro" /></span>
+              <div>
+                <p class="focus-title">Miro</p>
+                <p class="focus-text">Workshops and journey maps</p>
+              </div>
             </li>
             <li>
-              <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/intellijidea.svg" alt="IntelliJ IDEA" class="tool-icon tool-icon-intellij" />
-              IntelliJ IDEA
+              <span class="focus-icon" aria-hidden="true"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/intellijidea.svg" alt="" class="tool-icon tool-icon-intellij" /></span>
+              <div>
+                <p class="focus-title">IntelliJ IDEA</p>
+                <p class="focus-text">Test automation</p>
+              </div>
             </li>
             <li>
-              <svg class="tool-icon" viewBox="0 0 24 24" fill="#0066FF" xmlns="http://www.w3.org/2000/svg">
-                <path d="M13.64 21.97c-.5.12-1.01.18-1.53.18-5.51 0-9.98-4.47-9.98-9.98C2.13 6.5 6.6 2.03 12.11 2.03c5.52 0 9.99 4.47 9.99 9.98 0 .51-.06 1.02-.18 1.52l-2.44-1.22c.04-.23.07-.46.07-.7 0-4.68-3.8-8.48-8.48-8.48S3.63 7.33 3.63 12.01s3.8 8.48 8.48 8.48c.24 0 .47-.03.7-.07l1.22 2.44zm2.71-11.14c.21.21.21.56 0 .77L14.77 14l1.58 1.58c.21.21.21.56 0 .77-.11.11-.25.16-.38.16s-.27-.05-.38-.16l-1.58-1.58-1.58 1.58c-.11.11-.25.16-.38.16s-.27-.05-.38-.16c-.21-.21-.21-.56 0-.77L13.02 14l-1.58-1.58c-.21-.21-.21-.56 0-.77.21-.21.56-.21.77 0L14 13.23l1.58-1.58c.21-.21.56-.21.77 0z"/>
-              </svg>
-              Cursor
+              <span class="focus-icon" aria-hidden="true"><svg class="tool-icon" viewBox="0 0 24 24" fill="#0066FF" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M13.64 21.97c-.5.12-1.01.18-1.53.18-5.51 0-9.98-4.47-9.98-9.98C2.13 6.5 6.6 2.03 12.11 2.03c5.52 0 9.99 4.47 9.99 9.98 0 .51-.06 1.02-.18 1.52l-2.44-1.22c.04-.23.07-.46.07-.7 0-4.68-3.8-8.48-8.48-8.48S3.63 7.33 3.63 12.01s3.8 8.48 8.48 8.48c.24 0 .47-.03.7-.07l1.22 2.44zm2.71-11.14c.21.21.21.56 0 .77L14.77 14l1.58 1.58c.21.21.21.56 0 .77-.11.11-.25.16-.38.16s-.27-.05-.38-.16l-1.58-1.58-1.58 1.58c-.11.11-.25.16-.38.16s-.27-.05-.38-.16c-.21-.21-.21-.56 0-.77L13.02 14l-1.58-1.58c-.21-.21-.21-.56 0-.77.21-.21.56-.21.77 0L14 13.23l1.58-1.58c.21-.21.56-.21.77 0z"/>
+              </svg></span>
+              <div>
+                <p class="focus-title">Cursor</p>
+                <p class="focus-text">AI-assisted prototyping</p>
+              </div>
             </li>
             <li>
-              <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/visualstudiocode.svg" alt="VSCode" class="tool-icon tool-icon-vscode" />
-              VSCode
+              <span class="focus-icon" aria-hidden="true"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/visualstudiocode.svg" alt="" class="tool-icon tool-icon-vscode" /></span>
+              <div>
+                <p class="focus-title">VS Code</p>
+                <p class="focus-text">Side-project builds</p>
+              </div>
             </li>
           </ul>
         </article>

@@ -12,7 +12,8 @@
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="icon" href="/favicon.ico" sizes="32x32" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-    <meta name="theme-color" content="#1d4ed8" />
+    <meta name="theme-color" content="#000000" />
+    <meta name="color-scheme" content="dark" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://jeremyeletto.com/" />
     <meta property="og:title" content="Jeremy Eletto | Product Manager, Trading Platforms & AI" />
@@ -33,59 +34,48 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
-    <script src="https://unpkg.com/@phosphor-icons/web"></script>
   </head>
   <body>
-    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
-      <i class="ph ph-sun" id="themeIcon"></i>
-    </button>
-    <div class="page-shell">
-      <div class="halo"></div>
-      <div class="halo halo-right"></div>
-      <main id="top">
-      <header class="hero glass" id="hero">
-        <div class="hero-top">
-          <div class="hero-illustration">
-            <video
-              id="heroVideo"
-              autoplay
-              loop
-              muted
-              playsinline
-              class="hero-video"
-            >
-              <source src="backgroundmatch.mp4" type="video/mp4" />
-              Your browser does not support the video tag.
-            </video>
-          </div>
-          <div class="hero-text">
-            <p class="eyebrow">Product Manager • Trading Platforms • AI</p>
-            <h1 class="breathing-text">Hi, I'm <span class="highlight">Jeremy</span>, an experienced product manager building scalable trading systems.</h1>
-            <div class="hero-right">
-              <div class="hero-actions">
-                <a class="cta primary" href="mailto:elettoj@gmail.com">Let's collaborate</a>
-                <a class="cta secondary" href="JeremyElettoResume.pdf">Download resumé</a>
-              </div>
-              <div class="meta">
-                <span>📍 New York, NY</span>
-                <span>📞 (516) 468-9152</span>
-                <a href="https://linkedin.com/in/jeremyeletto/" target="_blank" rel="noreferrer"
-                  >LinkedIn</a
-                >
-              </div>
-            </div>
-          </div>
-        </div>
-      </header>
+    <header class="nav">
+      <div class="nav-inner">
+        <a class="brand" href="#top"><svg class="logo" viewBox="0 0 512 512" aria-hidden="true"><path fill="#2b2b2b" d="M48 24 H464 L426 452 L256 500 L86 452 Z"/><path fill="#4d4d4d" d="M256 62 H424 L392 422 L256 460 Z"/><path fill="#fff" d="M196 150 H240 V420 L118 390 V318 L158 324 V360 L196 368 Z"/><path fill="#fff" d="M276 150 H396 L390 194 H320 V262 H384 L380 302 H320 V370 L390 356 L386 402 L276 428 Z"/></svg><span>Jeremy Eletto</span></a>
+        <nav class="nav-links" aria-label="Sections">
+          <a href="#work">Work</a>
+          <a href="#experience">Experience</a>
+          <a href="JeremyElettoResume.pdf">Resume</a>
+        </nav>
+      </div>
+    </header>
 
-      <section class="section-grid" id="summary">
-        <article class="glass card span-2">
-          <h2>About</h2>
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Product Manager · Trading Platforms · AI</p>
+          <h1>Hi, I'm Jeremy, an experienced product manager building scalable trading systems.</h1>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="mailto:elettoj@gmail.com">Let's collaborate</a>
+            <a class="btn btn-secondary" href="JeremyElettoResume.pdf">Download resumé</a>
+          </div>
+          <p class="meta">
+            <span>New York, NY</span><span>(516) 468-9152</span
+            ><a href="https://linkedin.com/in/jeremyeletto/" target="_blank" rel="noreferrer">LinkedIn</a>
+          </p>
+        </div>
+        <div class="hero-media">
+          <video autoplay loop muted playsinline class="hero-video">
+            <source src="hero-wave.mp4" type="video/mp4" />
+          </video>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <p class="section-label">01 / About</p>
+        <div class="section-body prose">
           <p>
             I'm a product manager at Interactive Brokers, where I co-lead IBKR Desktop, the firm's
             next-generation trading platform. Since launch I've helped grow it to hundreds of
-            thousands of users, owning features from options trading to screeners to the telemetry that tells us
-            how traders actually use them.
+            thousands of users, owning features from options trading to screeners to the telemetry
+            that tells us how traders actually use them.
           </p>
           <p>
             I started on the client side, onboarding hedge funds and advisory firms, so I build with
@@ -98,278 +88,151 @@
             alerting system to MCP as well, and built the Claude skills library that all 15 PMs on my
             team now use. Day to day, I build features and Figma designs with AI myself.
           </p>
-          <p>
-            Outside work I build my own products, which keeps me hands-on with design and code.
-          </p>
-        </article>
-
-        <article class="glass card" id="achievements">
-          <h2>What I Do</h2>
-          <ul class="focus-list">
-            <li>
-              <span class="focus-icon" aria-hidden="true"><i class="ph ph-compass"></i></span>
-              <div>
-                <p class="focus-title">Strategy</p>
-                <p class="focus-text">Set product vision and roadmaps</p>
-              </div>
-            </li>
-            <li>
-              <span class="focus-icon" aria-hidden="true"><i class="ph ph-chart-line-up"></i></span>
-              <div>
-                <p class="focus-title">Insight</p>
-                <p class="focus-text">Turn research and data into decisions</p>
-              </div>
-            </li>
-            <li>
-              <span class="focus-icon" aria-hidden="true"><i class="ph ph-rocket-launch"></i></span>
-              <div>
-                <p class="focus-title">Delivery</p>
-                <p class="focus-text">Lead engineers from spec to launch</p>
-              </div>
-            </li>
-            <li>
-              <span class="focus-icon" aria-hidden="true"><i class="ph ph-sparkle"></i></span>
-              <div>
-                <p class="focus-title">AI</p>
-                <p class="focus-text">Build AI tools with Claude and MCP</p>
-              </div>
-            </li>
-          </ul>
-        </article>
-
-        <article class="glass card">
-          <h2>Toolset</h2>
-          <ul class="focus-list compact">
-            <li>
-              <span class="focus-icon" aria-hidden="true"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/jira.svg" alt="" class="tool-icon tool-icon-jira" /></span>
-              <div>
-                <p class="focus-title">Jira</p>
-                <p class="focus-text">Roadmaps and sprints</p>
-              </div>
-            </li>
-            <li>
-              <span class="focus-icon" aria-hidden="true"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/confluence.svg" alt="" class="tool-icon tool-icon-confluence" /></span>
-              <div>
-                <p class="focus-title">Confluence</p>
-                <p class="focus-text">Specs and PRDs</p>
-              </div>
-            </li>
-            <li>
-              <span class="focus-icon" aria-hidden="true"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/tableau.svg" alt="" class="tool-icon tool-icon-tableau" /></span>
-              <div>
-                <p class="focus-title">Tableau</p>
-                <p class="focus-text">Product analytics</p>
-              </div>
-            </li>
-            <li>
-              <span class="focus-icon" aria-hidden="true"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/figma.svg" alt="" class="tool-icon tool-icon-figma" /></span>
-              <div>
-                <p class="focus-title">Figma</p>
-                <p class="focus-text">Wireframes and prototypes</p>
-              </div>
-            </li>
-            <li>
-              <span class="focus-icon" aria-hidden="true"><svg class="tool-icon" viewBox="0 0 24 24" fill="#005571" xmlns="http://www.w3.org/2000/svg"><path d="M13.394 0C8.683 0 4.609 2.716 2.644 6.667h15.641a4.77 4.77 0 0 0 3.073-1.11c.446-.375.864-.785 1.247-1.243l.001-.002A11.974 11.974 0 0 0 13.394 0zM1.804 8.889a12.009 12.009 0 0 0 0 6.222h14.7a3.111 3.111 0 1 0 0-6.222zm.84 8.444C4.61 21.283 8.684 24 13.395 24c3.701 0 7.011-1.677 9.212-4.312l-.001-.002a9.958 9.958 0 0 0-1.247-1.243 4.77 4.77 0 0 0-3.073-1.11z"/></svg></span>
-              <div>
-                <p class="focus-title">Elasticsearch</p>
-                <p class="focus-text">Telemetry monitoring</p>
-              </div>
-            </li>
-            <li>
-              <span class="focus-icon" aria-hidden="true"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/intellijidea.svg" alt="" class="tool-icon tool-icon-intellij" /></span>
-              <div>
-                <p class="focus-title">IntelliJ IDEA</p>
-                <p class="focus-text">Test automation</p>
-              </div>
-            </li>
-            <li>
-              <span class="focus-icon" aria-hidden="true"><svg class="tool-icon" viewBox="0 0 24 24" fill="#D97757" xmlns="http://www.w3.org/2000/svg"><path d="m4.7144 15.9555 4.7174-2.6471.079-.2307-.079-.1275h-.2307l-.7893-.0486-2.6956-.0729-2.3375-.0971-2.2646-.1214-.5707-.1215-.5343-.7042.0546-.3522.4797-.3218.686.0608 1.5179.1032 2.2767.1578 1.6514.0972 2.4468.255h.3886l.0546-.1579-.1336-.0971-.1032-.0972L6.973 9.8356l-2.55-1.6879-1.3356-.9714-.7225-.4918-.3643-.4614-.1578-1.0078.6557-.7225.8803.0607.2246.0607.8925.686 1.9064 1.4754 2.4893 1.8336.3643.3035.1457-.1032.0182-.0728-.164-.2733-1.3539-2.4467-1.445-2.4893-.6435-1.032-.17-.6194c-.0607-.255-.1032-.4674-.1032-.7285L6.287.1335 6.6997 0l.9957.1336.419.3642.6192 1.4147 1.0018 2.2282 1.5543 3.0296.4553.8985.2429.8318.091.255h.1579v-.1457l.1275-1.706.2368-2.0947.2307-2.6957.0789-.7589.3764-.9107.7468-.4918.5828.2793.4797.686-.0668.4433-.2853 1.8517-.5586 2.9021-.3643 1.9429h.2125l.2429-.2429.9835-1.3053 1.6514-2.0643.7286-.8196.85-.9046.5464-.4311h1.0321l.759 1.1293-.34 1.1657-1.0625 1.3478-.8804 1.1414-1.2628 1.7-.7893 1.36.0729.1093.1882-.0183 2.8535-.607 1.5421-.2794 1.8396-.3157.8318.3886.091.3946-.3278.8075-1.967.4857-2.3072.4614-3.4364.8136-.0425.0304.0486.0607 1.5482.1457.6618.0364h1.621l3.0175.2247.7892.522.4736.6376-.079.4857-1.2142.6193-1.6393-.3886-3.825-.9107-1.3113-.3279h-.1822v.1093l1.0929 1.0686 2.0035 1.8092 2.5075 2.3314.1275.5768-.3218.4554-.34-.0486-2.2039-1.6575-.85-.7468-1.9246-1.621h-.1275v.17l.4432.6496 2.3436 3.5214.1214 1.0807-.17.3521-.6071.2125-.6679-.1214-1.3721-1.9246L14.38 17.959l-1.1414-1.9428-.1397.079-.674 7.2552-.3156.3703-.7286.2793-.6071-.4614-.3218-.7468.3218-1.4753.3886-1.9246.3157-1.53.2853-1.9004.17-.6314-.0121-.0425-.1397.0182-1.4328 1.9672-2.1796 2.9446-1.7243 1.8456-.4128.164-.7164-.3704.0667-.6618.4008-.5889 2.386-3.0357 1.4389-1.882.929-1.0868-.0062-.1579h-.0546l-6.3385 4.1164-1.1293.1457-.4857-.4554.0608-.7467.2307-.2429 1.9064-1.3114Z"/></svg></span>
-              <div>
-                <p class="focus-title">Claude</p>
-                <p class="focus-text">Productivity and development</p>
-              </div>
-            </li>
-            <li>
-              <span class="focus-icon" aria-hidden="true"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/visualstudiocode.svg" alt="" class="tool-icon tool-icon-vscode" /></span>
-              <div>
-                <p class="focus-title">VS Code</p>
-                <p class="focus-text">Side-project builds</p>
-              </div>
-            </li>
-          </ul>
-        </article>
+          <p>Outside work I build my own products, which keeps me hands-on with design and code.</p>
+        </div>
       </section>
 
-      <section id="ai-work">
-        <article class="glass card ai-card">
-          <div class="ai-head">
-            <p class="case-eyebrow">AI work · 2026</p>
-            <h2>A hands-on PM building with AI, inside and out</h2>
-            <p class="ai-intro">
-              I build scalable AI systems for our clients and the tools my team works with, lead
-              their adoption, and use AI myself to ship features and designs.
-            </p>
-          </div>
-          <div class="ai-grid">
-            <div class="ai-tile">
-              <span class="focus-icon" aria-hidden="true"><i class="ph ph-globe"></i></span>
-              <p class="ai-label">For clients</p>
-              <p class="case-metric">Millions <span>of calls a week</span></p>
-              <p class="case-text">
-                I own Interactive Brokers' AI stock screener. Clients screen in plain language inside
-                the platform or from their own AI assistant through the MCP tool I built, and can set
-                alerts through the same connector.
+      <section class="section" id="work">
+        <p class="section-label">02 / AI work</p>
+        <div class="section-body">
+          <h2>A hands-on PM building with AI, inside and out</h2>
+          <p class="lead">
+            I build scalable AI systems for our clients and the tools my team works with, lead their
+            adoption, and use AI myself to ship features and designs.
+          </p>
+          <div class="stats">
+            <div class="stat">
+              <p class="stat-label">For clients</p>
+              <p class="stat-value">Millions</p>
+              <p class="stat-unit">of MCP calls a week</p>
+              <p class="stat-text">
+                I own IBKR's AI stock screener. Clients screen in plain language inside the platform
+                or from their own AI assistant through the MCP tool I built, and can set alerts through
+                the same connector.
               </p>
             </div>
-            <div class="ai-tile">
-              <span class="focus-icon" aria-hidden="true"><i class="ph ph-stack"></i></span>
-              <p class="ai-label">For my team</p>
-              <p class="case-metric">~20 <span>Claude skills</span></p>
-              <p class="case-text">
-                I built and maintain a GitLab library of skills for spec writing, Jira creation, and
-                meeting notes, built as a shared system the whole team draws on.
+            <div class="stat">
+              <p class="stat-label">For my team</p>
+              <p class="stat-value">~20</p>
+              <p class="stat-unit">Claude skills</p>
+              <p class="stat-text">
+                A GitLab library for spec writing, Jira creation, and meeting notes, built as a shared
+                system the whole team draws on.
               </p>
             </div>
-            <div class="ai-tile">
-              <span class="focus-icon" aria-hidden="true"><i class="ph ph-users-three"></i></span>
-              <p class="ai-label">Leading adoption</p>
-              <p class="case-metric">15 of 15 <span>PMs on board</span></p>
-              <p class="case-text">
+            <div class="stat">
+              <p class="stat-label">Leading adoption</p>
+              <p class="stat-value">15/15</p>
+              <p class="stat-unit">PMs on board</p>
+              <p class="stat-text">
                 Every PM on the team uses the library. Others contribute skills, and I review and
                 approve each change so quality holds as it grows.
               </p>
             </div>
-            <div class="ai-tile">
-              <span class="focus-icon" aria-hidden="true"><i class="ph ph-hammer"></i></span>
-              <p class="ai-label">Building it myself</p>
-              <p class="case-metric">Code + Figma <span>with AI</span></p>
-              <p class="case-text">
-                I develop new features with AI directly in our platforms and generate Figma designs
-                with AI, taking them from working prototype to production-ready myself.
+            <div class="stat">
+              <p class="stat-label">Building it myself</p>
+              <p class="stat-value">Code + Figma</p>
+              <p class="stat-unit">with AI</p>
+              <p class="stat-text">
+                I develop features with AI directly in our platforms and generate Figma designs,
+                taking them from working prototype to production-ready myself.
               </p>
             </div>
           </div>
-        </article>
+        </div>
       </section>
 
-      <section class="section-grid" id="projects">
-        <article class="glass card span-2">
-          <h2>Personal Projects</h2>
-          <div class="project-list">
-            <div class="project-item">
-              <div class="project-header">
-                <h3>
-                  <a href="https://homeupgrades.xyz" target="_blank" rel="noreferrer">
-                    HomeUpgrades.xyz
-                  </a>
-                </h3>
-                <span class="project-status">Active</span>
-              </div>
-              <p class="project-description">
-                A side project I designed and built solo to help homeowners discover and plan
-                home improvement projects, from idea to scoped plan.
-              </p>
-              <div class="project-tags">
-                <span class="project-tag">Web Development</span>
-                <span class="project-tag">Product Design</span>
-                <span class="project-tag">User Experience</span>
-              </div>
+      <section class="section" id="experience">
+        <p class="section-label">03 / Experience</p>
+        <div class="section-body">
+          <article class="role">
+            <div class="role-head">
+              <h3>Product Manager, Trading Platforms</h3>
+              <span class="role-date">Oct 2022 - Present</span>
             </div>
+            <p class="role-org">Interactive Brokers · New York, NY</p>
+            <ul>
+              <li>Own IBKR's AI stock screener, embedded in the platform and exposed as an MCP tool that lets external clients screen from AI assistants, now serving millions of calls a week.</li>
+              <li>Revamped the alerting system: more alert conditions, unified cross-platform storage, push notification delivery, and alert setup through our MCP connector.</li>
+              <li>Built and maintain the PM team's library of about 20 Claude skills in GitLab (spec writing, Jira creation, meeting notes), adopted by all 15 PMs. I review and approve every contribution.</li>
+              <li>Co-lead strategy and roadmap for IBKR Desktop, growing it from launch to hundreds of thousands of users with features like screeners, search, alerts, and custom layouts.</li>
+              <li>Built telemetry across million-order pipelines covering feature usage, order origination, and app performance, which now drives roadmap decisions.</li>
+              <li>Set up a UX research pipeline: a client feedback forum plus an internal dashboard that segments users by behavior for targeted research.</li>
+              <li>Lead 6-8 engineers across agile pods and own QA automation and release quality gates.</li>
+            </ul>
+          </article>
+          <article class="role">
+            <div class="role-head">
+              <h3>Institutional Services, Client Onboarding</h3>
+              <span class="role-date">Jan 2021 - Oct 2022</span>
+            </div>
+            <p class="role-org">Interactive Brokers · Greenwich, CT</p>
+            <ul>
+              <li>Onboarded 25-35 institutional accounts at a time, including hedge funds, introducing brokers, and advisory firms.</li>
+              <li>Ran tailored platform training for top-tier institutional clients.</li>
+              <li>Resolved complex trade, margin, and regulatory issues in real time.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="approach">
+        <p class="section-label">04 / How I work</p>
+        <div class="section-body">
+          <div class="grid-4">
+            <div><p class="item-title">Strategy</p><p class="item-text">Set product vision and roadmaps</p></div>
+            <div><p class="item-title">Insight</p><p class="item-text">Turn research and data into decisions</p></div>
+            <div><p class="item-title">Delivery</p><p class="item-text">Lead engineers from spec to launch</p></div>
+            <div><p class="item-title">AI</p><p class="item-text">Build AI tools with Claude and MCP</p></div>
           </div>
-        </article>
-        <article class="glass card">
-          <h2>Skills</h2>
-          <ul class="pill-list compact">
-            <li>Product Strategy</li>
-            <li>Roadmapping</li>
-            <li>AI Agents & MCP</li>
-            <li>Prompt & Skill Design</li>
-            <li>User Research</li>
-            <li>Telemetry & Analytics</li>
-            <li>Agile & Scrum</li>
-            <li>Release Management</li>
-            <li>Product Launch</li>
+          <ul class="tools">
+            <li><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/jira.svg" alt="" class="tool-icon" /><span class="tool-name">Jira</span><span class="tool-use">Roadmaps and sprints</span></li>
+            <li><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/confluence.svg" alt="" class="tool-icon" /><span class="tool-name">Confluence</span><span class="tool-use">Specs and PRDs</span></li>
+            <li><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/tableau.svg" alt="" class="tool-icon" /><span class="tool-name">Tableau</span><span class="tool-use">Product analytics</span></li>
+            <li><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/figma.svg" alt="" class="tool-icon" /><span class="tool-name">Figma</span><span class="tool-use">Wireframes and prototypes</span></li>
+            <li><svg class="tool-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.394 0C8.683 0 4.609 2.716 2.644 6.667h15.641a4.77 4.77 0 0 0 3.073-1.11c.446-.375.864-.785 1.247-1.243l.001-.002A11.974 11.974 0 0 0 13.394 0zM1.804 8.889a12.009 12.009 0 0 0 0 6.222h14.7a3.111 3.111 0 1 0 0-6.222zm.84 8.444C4.61 21.283 8.684 24 13.395 24c3.701 0 7.011-1.677 9.212-4.312l-.001-.002a9.958 9.958 0 0 0-1.247-1.243 4.77 4.77 0 0 0-3.073-1.11z"/></svg><span class="tool-name">Elasticsearch</span><span class="tool-use">Telemetry monitoring</span></li>
+            <li><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/intellijidea.svg" alt="" class="tool-icon" /><span class="tool-name">IntelliJ IDEA</span><span class="tool-use">Test automation</span></li>
+            <li><svg class="tool-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m4.7144 15.9555 4.7174-2.6471.079-.2307-.079-.1275h-.2307l-.7893-.0486-2.6956-.0729-2.3375-.0971-2.2646-.1214-.5707-.1215-.5343-.7042.0546-.3522.4797-.3218.686.0608 1.5179.1032 2.2767.1578 1.6514.0972 2.4468.255h.3886l.0546-.1579-.1336-.0971-.1032-.0972L6.973 9.8356l-2.55-1.6879-1.3356-.9714-.7225-.4918-.3643-.4614-.1578-1.0078.6557-.7225.8803.0607.2246.0607.8925.686 1.9064 1.4754 2.4893 1.8336.3643.3035.1457-.1032.0182-.0728-.164-.2733-1.3539-2.4467-1.445-2.4893-.6435-1.032-.17-.6194c-.0607-.255-.1032-.4674-.1032-.7285L6.287.1335 6.6997 0l.9957.1336.419.3642.6192 1.4147 1.0018 2.2282 1.5543 3.0296.4553.8985.2429.8318.091.255h.1579v-.1457l.1275-1.706.2368-2.0947.2307-2.6957.0789-.7589.3764-.9107.7468-.4918.5828.2793.4797.686-.0668.4433-.2853 1.8517-.5586 2.9021-.3643 1.9429h.2125l.2429-.2429.9835-1.3053 1.6514-2.0643.7286-.8196.85-.9046.5464-.4311h1.0321l.759 1.1293-.34 1.1657-1.0625 1.3478-.8804 1.1414-1.2628 1.7-.7893 1.36.0729.1093.1882-.0183 2.8535-.607 1.5421-.2794 1.8396-.3157.8318.3886.091.3946-.3278.8075-1.967.4857-2.3072.4614-3.4364.8136-.0425.0304.0486.0607 1.5482.1457.6618.0364h1.621l3.0175.2247.7892.522.4736.6376-.079.4857-1.2142.6193-1.6393-.3886-3.825-.9107-1.3113-.3279h-.1822v.1093l1.0929 1.0686 2.0035 1.8092 2.5075 2.3314.1275.5768-.3218.4554-.34-.0486-2.2039-1.6575-.85-.7468-1.9246-1.621h-.1275v.17l.4432.6496 2.3436 3.5214.1214 1.0807-.17.3521-.6071.2125-.6679-.1214-1.3721-1.9246L14.38 17.959l-1.1414-1.9428-.1397.079-.674 7.2552-.3156.3703-.7286.2793-.6071-.4614-.3218-.7468.3218-1.4753.3886-1.9246.3157-1.53.2853-1.9004.17-.6314-.0121-.0425-.1397.0182-1.4328 1.9672-2.1796 2.9446-1.7243 1.8456-.4128.164-.7164-.3704.0667-.6618.4008-.5889 2.386-3.0357 1.4389-1.882.929-1.0868-.0062-.1579h-.0546l-6.3385 4.1164-1.1293.1457-.4857-.4554.0608-.7467.2307-.2429 1.9064-1.3114Z"/></svg><span class="tool-name">Claude</span><span class="tool-use">Productivity and development</span></li>
+            <li><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/visualstudiocode.svg" alt="" class="tool-icon" /><span class="tool-name">VS Code</span><span class="tool-use">Side-project builds</span></li>
           </ul>
-        </article>
+        </div>
       </section>
 
-      <section class="section-grid" id="experience">
-        <article class="glass card span-2">
-          <div class="section-header">
-            <h2>Professional Experience</h2>
-            <span class="chip">2021 - Present</span>
-          </div>
-          <div class="timeline">
-            <div class="timeline-event">
-              <div>
-                <p class="label">Product Manager - Trading Platforms</p>
-                <p class="muted">Interactive Brokers • Oct 2022 - Present • New York, NY</p>
-              </div>
-              <ul>
-                <li>
-                  Own IBKR's AI stock screener, embedded in the platform and exposed as an MCP tool
-                  that lets external clients screen from AI assistants, now serving millions of calls a
-                  week.
-                </li>
-                <li>
-                  Revamped the alerting system: more alert conditions, unified cross-platform storage,
-                  push notification delivery, and alert setup through our MCP connector.
-                </li>
-                <li>
-                  Built and maintain the PM team's library of about 20 Claude skills in GitLab (spec
-                  writing, Jira creation, meeting notes), adopted by all 15 PMs. I review and approve
-                  every contribution.
-                </li>
-                <li>
-                  Co-lead strategy and roadmap for IBKR Desktop, growing it from launch to hundreds of
-                  thousands of users with features like screeners, search, alerts, and custom layouts.
-                </li>
-                <li>
-                  Built telemetry across million-order pipelines covering feature usage, order
-                  origination, and app performance, which now drives roadmap decisions.
-                </li>
-                <li>
-                  Set up a UX research pipeline: a client feedback forum plus an internal dashboard
-                  that segments users by behavior for targeted research.
-                </li>
-                <li>
-                  Lead 6-8 engineers across agile pods and own QA automation and release quality gates.
-                </li>
-              </ul>
+      <section class="section" id="projects">
+        <p class="section-label">05 / Projects</p>
+        <div class="section-body">
+          <a class="project" href="https://homeupgrades.xyz" target="_blank" rel="noreferrer">
+            <div class="role-head">
+              <h3>HomeUpgrades.xyz <span class="arrow" aria-hidden="true">↗</span></h3>
+              <span class="role-date">Active</span>
             </div>
-            <div class="timeline-event">
-              <div>
-                <p class="label">Institutional Services - Client Onboarding</p>
-                <p class="muted">Interactive Brokers • Jan 2021 - Oct 2022 • Greenwich, CT</p>
-              </div>
-              <ul>
-                <li>
-                  Onboarded 25-35 institutional accounts at a time, including hedge funds,
-                  introducing brokers, and advisory firms.
-                </li>
-                <li>Ran tailored platform training for top-tier institutional clients.</li>
-                <li>Resolved complex trade, margin, and regulatory issues in real time.</li>
-              </ul>
-            </div>
+            <p class="item-text">
+              A side project I designed and built solo to help homeowners discover and plan home
+              improvement projects, from idea to scoped plan.
+            </p>
+          </a>
+        </div>
+      </section>
+
+      <section class="section" id="education">
+        <p class="section-label">06 / Education &amp; skills</p>
+        <div class="section-body">
+          <div class="role-head">
+            <h3>Monmouth University</h3>
+            <span class="role-date">2016 - 2020</span>
           </div>
-        </article>
-
-
-        <article class="glass card">
-          <h2>Education</h2>
-          <p class="label">Monmouth University</p>
-          <p class="muted">B.S. Business Administration, Finance • 2016 - 2020</p>
-          <p class="muted">GPA 3.7 • Magna Cum Laude • Intl. Business Honor Society</p>
-        </article>
+          <p class="role-org">B.S. Business Administration, Finance · GPA 3.7 · Magna Cum Laude · Intl. Business Honor Society</p>
+          <ul class="tags">
+            <li>Product Strategy</li><li>Roadmapping</li><li>AI Agents &amp; MCP</li><li>Prompt &amp; Skill Design</li><li>User Research</li><li>Telemetry &amp; Analytics</li><li>Agile &amp; Scrum</li><li>Release Management</li><li>Product Launch</li>
+          </ul>
+        </div>
       </section>
     </main>
 
-      <footer class="footer glass" id="footer">
-        <p>© <span id="year"></span> Jeremy Eletto - Product Manager, New York.</p>
-        <a href="mailto:elettoj@gmail.com">elettoj@gmail.com</a>
-      </footer>
-    </div>
-    <script src="script.js" type="module"></script>
+    <footer class="footer">
+      <span>© <span id="year"></span> Jeremy Eletto</span>
+      <a href="mailto:elettoj@gmail.com">elettoj@gmail.com</a>
+    </footer>
+    <script src="script.js"></script>
   </body>
 </html>
-

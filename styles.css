@@ -111,11 +111,6 @@
   border-color: rgba(0, 0, 0, 0.12);
 }
 
-[data-theme="light"] .pill-list li:hover {
-  background: rgba(0, 0, 0, 0.05);
-  border-color: rgba(0, 0, 0, 0.2);
-}
-
 [data-theme="light"] .cta.secondary {
   background: transparent;
   border: 1px solid rgba(0, 0, 0, 0.2);
@@ -378,12 +373,6 @@ main {
 
 .glass::before {
   display: none;
-}
-
-.glass:hover {
-  transform: translateY(-2px);
-  border-color: rgba(255, 255, 255, 0.15);
-  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
 }
 
 .hero {
@@ -656,22 +645,56 @@ h2 {
   padding: 0.4rem 0.9rem;
   border-radius: 999px;
   border: 1px solid rgba(255, 255, 255, 0.16);
-  transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease;
   display: flex;
   align-items: center;
   gap: 0.5rem;
 }
 
-.pill-list li:hover {
-  transform: translateY(-2px);
-  border-color: rgba(255, 255, 255, 0.25);
-  background: rgba(255, 255, 255, 0.03);
-  font-size: 0.9rem;
-  transition: border-color 0.4s ease, background 0.4s ease, transform 0.4s ease;
+.focus-list {
+  list-style: none;
+  margin: 1.25rem 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
 }
 
-.pill-list li:hover {
-  transform: translateY(-1px);
+.focus-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.85rem;
+}
+
+.focus-icon {
+  flex-shrink: 0;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  font-size: 1.15rem;
+  color: var(--accent);
+  background: linear-gradient(135deg, rgba(188, 212, 255, 0.16), rgba(237, 212, 255, 0.1));
+  border: 1px solid rgba(188, 212, 255, 0.22);
+}
+
+[data-theme="light"] .focus-icon {
+  background: linear-gradient(135deg, rgba(74, 111, 165, 0.1), rgba(122, 95, 184, 0.08));
+  border-color: rgba(74, 111, 165, 0.2);
+}
+
+.focus-title {
+  margin: 0;
+  font-family: "Space Grotesk", "Inter", sans-serif;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.focus-text {
+  margin: 0.15rem 0 0;
+  color: var(--muted);
+  font-size: 0.875rem;
+  line-height: 1.45;
 }
 
 .pill-list.compact li {
@@ -838,11 +861,6 @@ h2 {
   color: rgba(255, 255, 255, 0.8);
   font-size: 0.8rem;
   transition: background 0.2s ease, border-color 0.2s ease;
-}
-
-.project-tag:hover {
-  background: rgba(255, 255, 255, 0.1);
-  border-color: rgba(255, 255, 255, 0.15);
 }
 
 .label {

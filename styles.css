@@ -445,7 +445,7 @@ main {
 
 .hero-text h1 {
   font-family: var(--font-sans);
-  font-size: clamp(2rem, 4.2vw, 2.9rem);
+  font-size: clamp(2.25rem, 5vw, 3.4rem);
   margin: 0;
   letter-spacing: -0.035em;
   font-weight: 600;

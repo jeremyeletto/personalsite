@@ -756,9 +756,6 @@ h2 {
   filter: brightness(0) saturate(100%) invert(44%) sepia(97%) saturate(2452%) hue-rotate(228deg) brightness(104%) contrast(101%);
 }
 
-.tool-icon-miro {
-  filter: brightness(0) saturate(100%) invert(70%) sepia(84%) saturate(3973%) hue-rotate(331deg) brightness(105%) contrast(95%);
-}
 
 .tool-icon-intellij {
   filter: brightness(0) saturate(100%) invert(28%) sepia(98%) saturate(6108%) hue-rotate(242deg) brightness(98%) contrast(101%);
